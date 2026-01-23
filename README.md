@@ -31,11 +31,12 @@ This is here because:
 
 This project taught me:
 
-- **I can learn complex systems quickly**
+- **I can learn complex systems despite the pace**
 - **I thrive under self-imposed challenges**
 - **Completion matters more than perfection**
-- **My medical background gives me persistence**
+
+- **And most importantly, I have what it takes**
 
 ---
 
-_"I didn't build a chess system. I built confidence. Everything else follows from that."_
+_"I didn't build a chess system. I built belief in myself."_

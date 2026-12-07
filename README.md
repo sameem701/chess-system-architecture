@@ -14,8 +14,7 @@
 
 ## Not a Portfolio Piece
 
-This isn't here to impress recruiters or universities.  
-This is here because:
+This project is simply here because:
 
 1. **I needed to prove to myself** I could handle complex systems
 2. **I needed evidence** that switching from medicine was right
